@@ -21,6 +21,18 @@
 - [16.11. TPU ne](#1611-tpu-ne)
 - [17.11. Svoboda zůstat doma](#1711-svoboda-zůstat-doma)
 - [18.11. Štěstí přeje připraveným](#1811-štěstí-přeje-připraveným)
+- [19.11.](#1911)
+- [20.11. Vývoj!](#2011-vývoj)
+- [21.11. Nemocnej kvůli lenosti?](#2111-nemocnej-kvůli-lenosti)
+- [22.11](#2211)
+- [23.11](#2311)
+- [24.11. Lidi jsou šílený](#2411-lidi-jsou-šílený)
+- [25.11.](#2511)
+- [26.11.](#2611)
+- [27.11. Kimči.. ne Kyoto!](#2711-kimči-ne-kyoto)
+- [28.11. Vánoční burita](#2811-vánoční-burita)
+- [29.11. Nakonec KCD2](#2911-nakonec-kcd2)
+- [30.11. Medovník číslo dvě](#3011-medovník-číslo-dvě)
 
 
 ### 1.11. Mimo festival
@@ -241,7 +253,136 @@ Ten novej byl skvělej. Stejnej humor v tomhle tisíciletí. Vlastně ten starej
 
 Večer jsem připravil všechno na ráno. Čaje, snídani, jógamatky, jóga video a dobře že jsem to udělal. Váleli jsme se ještě tři čtvrtě hodiny po tom co zazněl budík. Těžko říct co za to mohlo. Možná fakt, že těsně před spaním jsem se rozhodl, že s Áďou budeme vyvíjet ERP abychom prošli TQM.<br>
 Call s Manuelem a Olivierem<br>
-Olivier jen čuměl<br>
+
+<a href="../images/2026_november/18_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/18_1.jpg"></a>
+
 Ještě trochu Scrubs<br>
+Olivier jen čuměl<br>
 nechtělo se mi jet na kole<br>
+
+### 19.11.
+
+I tentokrát jsem věci připravil, ale Veru mě nevzbudila a já se tak protahoval až po jejím odchodu. Byl jsem krátkej, až to bolelo. Doslova.<br>
+Až při odchodu jsem si uvědomil, nebo spíš našel, že mi Verunka připravila snídani a tak jsem si ji ohřál v mikrovlnce a vyrazil až někdy kolem devátý. <br>
+
+<a href="../images/2026_november/19_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/19_1.jpg"></a>
+
+
+### 20.11. Vývoj!
+
+vláĎa call s monikou<br>
+ivan ozubení<br>
+laserování<br>
+salát ve věži<br>
+v pláštěnce na autobus<br>
+volat mámě<br>
+
+<a href="../images/2026_november/20_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/20_1.jpg"></a>
+
+
+<a href="../images/2026_november/20_2.jpg" target="_blank"><img src="../images/thumbnails/2026_november/20_2.jpg"></a>
+
+
+### 21.11. Nemocnej kvůli lenosti?
+
+Lekl jsem se, že Veru se něco stalo, protože nevstává. Ale četla jen v posteli knížku. Záda mě bolely jak čert, nos jsem měl pořád ucpanej, ale cítil jsem posun. Krk byl lepší, hleny spíš odtékaly, než že by mi jen ucpaly hlavu a vůbec. Přišlo mi, že imunita něco dělá.<br>
+Proč to ale dovolila, když není úplně marná? Leto jsem byl nemocnej dostkrát. Vícekrát než kdy předtím. Možná, že odpověd je jednoduchá. Letos jsem se podstatně míň hýbal. Autobus a to, že bydlím práci blíž, dělalo svoje. 2000 km na kole. 3000 to bylo rok předtím. 6000 dva roky zpátky. Data nelhala.<br>
+Veru pomáhala. Udělala dryják, snídani, kurkumové mléko a nějaký fakt nechutný arjuvédský čaj. Já zas připravil coleslaw. A pustil seriál. Opravdu jsem toho neudělal moc.<br>
+
+### 22.11
+
+
+<a href="../images/2026_november/22_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/22_1.jpg"></a>
+
+na procházku<br>
+metrem na ládví<br>
+pandí podchod<br>
+diskuse o válce<br>
+
+<a href="../images/2026_november/22_2.jpg" target="_blank"><img src="../images/thumbnails/2026_november/22_2.jpg"></a>
+
+na poli slunko a čaj<br>
+hlavy jsou dvě<br>
+autobusy žádný<br>
+v globusu nevařili dobře<br>
+koupili jsme veganský šity<br>
+chutnal jak točeňák<br>
+
+<a href="../images/2026_november/22_3.jpg" target="_blank"><img src="../images/thumbnails/2026_november/22_3.jpg"></a>
+
+veru pracovala<br>
+já chtěl rozchodit xtts<br>
+bez úspěchu<br>
+desítky GB a hodiny pythonových konfigurací<br>
+přes gemini to nějak šlo, ale openTTS v mobilu byl pořád lepší<br>
+
+### 23.11
+
+Veru mě vzbudila a po asi pěti minutách jsem to hecl a šel pomáhat se snídaní. Chci se krůček po krůčku zbavit ranního válení se v posteli. Nebo cold tureky, je to jedno.<br>
+laserování do skla<br>
+
+### 24.11. Lidi jsou šílený
+
+Koupil jsem google ai pro na rok ve slevě. 233 měsíčně je jeden oběd mínus a spousta zábavy a učené plus dospěl jsem k názoru.<br>
+Obzvlášť Elzabeth Holmes, o který byl film "Uvidíš všechno", na který jsme s Verunkou večer vyrazili na Anděl do Cinestáru. <br>
+
+<a href="../images/2026_november/23_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/23_1.jpg"></a>
+
+
+<a href="../images/2026_november/23_2.jpg" target="_blank"><img src="../images/thumbnails/2026_november/23_2.jpg"></a>
+
+
+### 25.11.
+
+
+<a href="../images/2026_november/25_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/25_1.jpg"></a>
+
+
+### 26.11.
+
+testy pro omara na reklamace ,definování tqm, tisk planeta core<br>
+Selhala tiskárna<br>
+
+<a href="../images/2026_november/26_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/26_1.jpg"></a>
+
+
+### 27.11. Kimči.. ne Kyoto!
+
+S ivanem do Kyota<br>
+Večer jsme přemýšleli, zda ssi něco promítnout. HDMI, ale bylo zapíchnutý v počítači. Kvůli KCDčku. Než přepojovat kabel, Veru se rozhodla, že chce vědět, o čem ta dvojka je.<br>
+
+<a href="../images/2026_november/27_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/27_1.jpg"></a>
+
+Přesunuli jsme se k počítači a Verunka se pustila do hraní. Já na ní koukal z postele a v laptopu jsem zkoušel Antigravity přesvědčit o tom, ať mi napíše aplikaci, která bude ukazovat Markdown.<br>
+Bylo to až děsivě jednoduchý. Zakázal jsem JavaScript, řekl, že aplikace má být v Go a než Verunka ukula meč, já měl hotovej prototyp.<br>
+
+### 28.11. Vánoční burita
+
+Jirka a Anne alias *Movie Fans* nám napsali, že jsou zpět, Docela spontánně jsme domluvili, že se uvidíme. Veru a já jsme tak nějak počítali s tím, že je to náhrada námi odřeknuté večeře a tak jsme dopoledne nakoupili věci na tradiční návštěvová burrita a dezert. Ten jsem tedy vybral až po snídani a málem byl průšvih na střeše, protože jsem prostem ukázal na Wallnut rolls a Anne nesmí ořechy. Ale jen ty, které neprojdou teplem.<br>
+Během dne jsem připravoval byt na návštěvu. A taky komadoval Antigravity. To druhý možná intenzivněji. Veru potom měla pocit, že jsme všechno dělali na poslední chvíli. Asi jo. Ale zvládli jsme to jen s asi 12 minutovým zpožděním.<br>
+Sraz jsme měli na Staromáku a vlastně až v metru mi došlo, že s véčou u nás možná vůbec nepočítají. Že si dáme svařák na náměstí, kde budou rozsvěcet strom a bude tam festive atmosféra a pokecáme a půjdem dom.<br>
+
+<a href="../images/2026_november/28_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/28_1.jpg"></a>
+
+Atmosféra tam byla. Festive asi taky, ale lidí tam bylo možná víc než na demošce na podporu prezidenta a dostat se kamkoliv byl zážitek, který mile rád už nikdy nebudu opakovat. Dostali jsme se s Verunkou až ke stromu a ušili jsme tak na sebe boudu. Anne s Jirkou byli na okraji náměstí.<br>
+Po velmi nepříjemném noření se davem a náročném hledání se během rozsvěcování stromu, jsem zahlédl Anne ve vánoční čapce. Dohodli jsme se, že dáme drink a vypadneme z tama. Veru brnka do skauťáku a měli volno. Dokonce jsme se tam dostali zkratkou skrz radnici.<br>
+Na chodbu jsme s dovolením stáhli z venčí stůl a židle a povídali si o cestě Maďarskem, o nové škole a o tom, že jsme připravili tu večeři, na kterou byli zvaní. Sic byla tma, ale vlastně nebylo pozdě. Tak akorát dojet metrem a busem k nám a pustit se do tofurit.<br>
+Je to vtipný jídlo. Člověk se zamaže, ale zasměje. I bílý víno pomáhá veselejší atmosféře. Povídali jsme a povídali až bylo skoro půl dvanáctý a láhev prázdná. Nás naštěstí nečekala cesta na druhou stranu Prahy. Ale i kdyby čekala, nepovažoval bych to za marný večer. Byl to vlastně moc milej sraz.<br>
+
+### 29.11. Nakonec KCD2
+
+Deset dní jsem nenapsal nic. Po snídani s Verunkou jsem chvíli koukal na videa na YouTube o tom jak fungují peníze a pak si sednul k deníku.<br>
+Veru <br>
+
+### 30.11. Medovník číslo dvě
+
+Pozvat nás v pátek na oběd bylo Ivanovi zřejmě málo. Když jsem dorazil do práce, byl už tam a připravoval na tabuli otázku týdne.<br>
+
+> Měl už jsi dnes Medovník?
+
+Přinesl totiž hned dva. Jasně v pondělí nás bývá hodně, ale dva medovníky znamenaly dva kousky dortu pro každého, zbytek na další dny a ještě kousíček pro Verunku domu do krabičky.<br>
+Jirka přišel až nekdy po desátý. Do tý doby jsem i bez něj dokázal nasadit <br>
+
+<a href="../images/2026_november/30_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/30_1.jpg"></a>
+
 [>> Prosinec](2026_december.md)<br>
