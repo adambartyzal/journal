@@ -21,18 +21,18 @@
 - [16.11. TPU ne](#1611-tpu-ne)
 - [17.11. Svoboda zůstat doma](#1711-svoboda-zůstat-doma)
 - [18.11. Štěstí přeje připraveným](#1811-štěstí-přeje-připraveným)
-- [19.11.](#1911)
+- [19.11. Bez internetu](#1911-bez-internetu)
 - [20.11. Vývoj!](#2011-vývoj)
 - [21.11. Nemocnej kvůli lenosti?](#2111-nemocnej-kvůli-lenosti)
-- [22.11](#2211)
-- [23.11](#2311)
+- [22.11. Chytat zbytky slunka](#2211-chytat-zbytky-slunka)
+- [23.11. LED není CO2](#2311-led-není-co2)
 - [24.11. Lidi jsou šílený](#2411-lidi-jsou-šílený)
 - [25.11.](#2511)
-- [26.11.](#2611)
+- [26.11. Coins](#2611-coins)
 - [27.11. Kimči.. ne Kyoto!](#2711-kimči-ne-kyoto)
 - [28.11. Vánoční burita](#2811-vánoční-burita)
 - [29.11. Nakonec KCD2](#2911-nakonec-kcd2)
-- [30.11. Medovník číslo dvě](#3011-medovník-číslo-dvě)
+- [30.11. Medovník jako palivo pro fitness](#3011-medovník-jako-palivo-pro-fitness)
 
 
 ### 1.11. Mimo festival
@@ -260,13 +260,17 @@ Ještě trochu Scrubs<br>
 Olivier jen čuměl<br>
 nechtělo se mi jet na kole<br>
 
-### 19.11.
+### 19.11. Bez internetu
 
 I tentokrát jsem věci připravil, ale Veru mě nevzbudila a já se tak protahoval až po jejím odchodu. Byl jsem krátkej, až to bolelo. Doslova.<br>
 Až při odchodu jsem si uvědomil, nebo spíš našel, že mi Verunka připravila snídani a tak jsem si ji ohřál v mikrovlnce a vyrazil až někdy kolem devátý. <br>
+Internet v práci šel docela na prd. Později jsem se dozvěděl, že to byl celosvětový fenomén. Vyšlo totiž GTA VI a 200 GB instalačku stahovaly miliony lidí. To mi nešlo moc do krámu. Já měl v plánu stáhnout KCD2. Nainstaloval jsem Steam a stáhl hru sice poloviční, ale pořád největší, jakou jsem kdy hrál.<br>
+Vláďovi to moc nepomohlo. Telefonoval s Monikou o Plzni. Ale nakonec to přepl na mobil. KCD2 za to nemohlo. GTA bylo viníkem.<br>
+Dostat tu hru z laptopu do počítače nebylo úplně přímočarý. Moje sata disk šachta má jen USB2. 100GB přenos by trval asi 2 hodiny. Rozhodl jsem se spojit počítače UTPčkem a zkopírovat to SSHčkem. A to šlo. Ale Windows postrádal nějaký knihovny. S Gemini jsem tak řešil, jak z mobilu dostat internet do laptopu a z laptopu do PC. I to nakonec nějak šlo a nakonec jsem tu hru rozchodil.<br>
 
 <a href="../images/2026_november/19_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/19_1.jpg"></a>
 
+Měl jsem radost, že na našem PC i dvojka jde. Byla dražší a byly by to vyhozený peníze, kdyby ne. Laptop to na ultra LOW sice taky pustil, ale nechtěl jsem si ho utavit.<br>
 
 ### 20.11. Vývoj!
 
@@ -289,7 +293,7 @@ Lekl jsem se, že Veru se něco stalo, protože nevstává. Ale četla jen v pos
 Proč to ale dovolila, když není úplně marná? Leto jsem byl nemocnej dostkrát. Vícekrát než kdy předtím. Možná, že odpověd je jednoduchá. Letos jsem se podstatně míň hýbal. Autobus a to, že bydlím práci blíž, dělalo svoje. 2000 km na kole. 3000 to bylo rok předtím. 6000 dva roky zpátky. Data nelhala.<br>
 Veru pomáhala. Udělala dryják, snídani, kurkumové mléko a nějaký fakt nechutný arjuvédský čaj. Já zas připravil coleslaw. A pustil seriál. Opravdu jsem toho neudělal moc.<br>
 
-### 22.11
+### 22.11. Chytat zbytky slunka
 
 
 <a href="../images/2026_november/22_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/22_1.jpg"></a>
@@ -316,7 +320,7 @@ bez úspěchu<br>
 desítky GB a hodiny pythonových konfigurací<br>
 přes gemini to nějak šlo, ale openTTS v mobilu byl pořád lepší<br>
 
-### 23.11
+### 23.11. LED není CO2
 
 Veru mě vzbudila a po asi pěti minutách jsem to hecl a šel pomáhat se snídaní. Chci se krůček po krůčku zbavit ranního válení se v posteli. Nebo cold tureky, je to jedno.<br>
 laserování do skla<br>
@@ -338,7 +342,7 @@ Obzvlášť Elzabeth Holmes, o který byl film "Uvidíš všechno", na který js
 <a href="../images/2026_november/25_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/25_1.jpg"></a>
 
 
-### 26.11.
+### 26.11. Coins
 
 testy pro omara na reklamace ,definování tqm, tisk planeta core<br>
 Selhala tiskárna<br>
@@ -374,7 +378,7 @@ Je to vtipný jídlo. Člověk se zamaže, ale zasměje. I bílý víno pomáhá
 Deset dní jsem nenapsal nic. Po snídani s Verunkou jsem chvíli koukal na videa na YouTube o tom jak fungují peníze a pak si sednul k deníku.<br>
 Veru <br>
 
-### 30.11. Medovník číslo dvě
+### 30.11. Medovník jako palivo pro fitness
 
 Pozvat nás v pátek na oběd bylo Ivanovi zřejmě málo. Když jsem dorazil do práce, byl už tam a připravoval na tabuli otázku týdne.<br>
 
@@ -385,4 +389,7 @@ Jirka přišel až nekdy po desátý. Do tý doby jsem i bez něj dokázal nasad
 
 <a href="../images/2026_november/30_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/30_1.jpg"></a>
 
+Domů jsem jel na kole. Přemýšlel jsem o návštěvě sauny ve Vysočanském fitku a zavolal to Veru. Ta už byla v Letňanech, ale fitko chtěla navštívit taky. Nějaký body pump. Já si řekl, že to to tam jen tak omrknu. Po sedmé jsme vyběhli ve cvičebním do OCčka a Veru zamířila rovnou do společné místnosti.<br>
+Já vyzkoušel běhání na páse, Bulharský Mrtvý Tah, který by měl být dobrý na hamstringy a lounges s kettlebelly. Překvapilo mě, jakej jsem v běhu chcípák. Neměly mě ty dva medovníky pohánět jak raketu?<br>
+Nefungovalo to tak.<br>
 [>> Prosinec](2026_december.md)<br>
