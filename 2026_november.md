@@ -214,6 +214,9 @@ Dál přišly Danča s Irčou, Klára a pak Vítek s Járou. Petr nepřišel, š
 Zato s Adélou jsme si povídali s svatbě. Vzali to indiánsky, něco co intenzivně sdíleli s mužem. Znělo to moc mile.<br>
 S Jindrou jsme našli společnou řeč hned. 17 let jak půlhodina. Z většiny lidí jsem měl pocit, že je život baví. Ruda teda narážel na to, že jsme všichni v Praze doktoři a ekonomové a jo.. Karel vlastnil firmu v Karlíně a na dovolenou letěl do Japonska Business class. Byl asi dál. Ale co, postavil jí sám. Cenil jsme to, i když máme na některý věci různý názory.<br>
 Pivovar byl hodně fancy. Ale pivo dobrý a burger sice stál 375 nebo kolik, ale byl v něm flák masa, byl udělanej dobře a hrancle byly taky fajn. Nevím na co si Míra stěžoval. Míra byl voják, to mě překvapilo.<br>
+
+<a href="../images/2026_november/14_4.jpg" target="_blank"><img src="../images/thumbnails/2026_november/14_4.jpg"></a>
+
 Ze Smetany jsme pokračovali do JRka. Já, Vítek, Jára, Karel, Joel a JD. Jindra to nakonec zabalil a šel za příbuznými na Hvězdárnu. Diskutovali jsme o všem možným. AI, válkách, PCT, který Joel přešel.. ale jedno pivo navíc stačilo. Bylo po jedný, když jsme se rozloučili a já vyrazil k řece na starou cestu.<br>
 Byla krásná noc. Takovýhle hvězdy v Praze nejsou. Vlastně si myslím, že Alpám to tam šlapalo na paty. A mrzlo. Jel jsem po námraze. Ale šlo to. Z Horní Lhoty jsem to vzal po velký. Potkal jsem dvě auta. Pohoda.<br>
 Sklenka vody, kus salámu a do postele. Bylo po druhý a já byl hotovej. Ale nadšenej. Byl to dobrej slučák.<br>
@@ -338,6 +341,7 @@ Obzvlášť Elzabeth Holmes, o který byl film "Uvidíš všechno", na který js
 
 ### 25.11.
 
+Spontánní meeting v době skutečného meetingu<br>
 
 <a href="../images/2026_november/25_1.jpg" target="_blank"><img src="../images/thumbnails/2026_november/25_1.jpg"></a>
 

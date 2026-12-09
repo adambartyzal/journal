@@ -9,6 +9,7 @@
 - [4.12. Topol zatím nejlepší](#412-topol-zatím-nejlepší)
 - [5.12. Film, ještě film a navrh hra](#512-film-ještě-film-a-navrh-hra)
 - [6.12. Windows je zlo](#612-windows-je-zlo)
+- [7.12.](#712)
 
 
 ### 1.12. Sisyfos a naslepo
@@ -27,6 +28,9 @@ Klára nabrala zpoždění. Vietnamka taky. Když jsme se nakonec potkali v kin�
 <a href="../images/2026_december/01_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/01_2.jpg"></a>
 
 Klára je nejen Vědec. Ona je Vědozvěst! Prý přijela z natáčení nějakýho pořadu, kde přibližovala co dělá dětem na Déčku. S Veru našli společnou řeč o učení. Čas před promítáním utekl jak nic a najednou nám mega sexy holčina trhala lístek a my se usazovali na naše prominentní místa.<br>
+
+<a href="../images/2026_december/01_3.jpg" target="_blank"><img src="../images/thumbnails/2026_december/01_3.jpg"></a>
+
 Za námi seděl Jirka filmový fanoušek. Svět je malej.<br>
 Film byl asi 80 let starý, italský, groteskní, fantaskní a moc sympatický. Měl jsem radost. Vláďu jsem pozval když dávali Plyn.. to bylo zlý. Tenhle nás nadchl všechny.<br>
 
@@ -88,4 +92,10 @@ V Kolíne jsem dokonce chytil městskou. Pět minut teda stála na nádraží (a
 Máma koukala na nějaký Egyptský pseudo dokumenty. Uvařila kundálkovou polévku a ukázala mi nefunkční laptop. Skoro jsem ho rozchodil. Dostal jsem se do Windows ale pak ho nějaká aktualizace zase sestřelila. Napadlo mě, že jeho plotnový disk přes dd přenesu na můj starý SSD. Ale byl menší a úspěch kopie nebyl zaručen. A šachta ho kopírovala asi hodinu na můj disk a hodinu na SSD. A pak to selhalo. Velká škoda. Nakonec jsem laptop zabalil do batohu s tím, že jí doma nainstaluju Linux. Třeba Mint. Ten je pro BFU dobrej.<br>
 Máma mi nabalila dárky. Deku a nějaký ovoce. Oblékli jsme se a šli jsme na náměstí poslechnout si kapely. Nějakej cover band hrál hity Suchého a Šlitra. Lidí tam bylo požehnaně, ale ne odporně jako na Staromáku. Až jsem se za tu myšlenku styděl, ale přišlo mi, že to není zlý místo pro život.<br>
 Radši jsem vyrazil na vlak, aby se mi ta myšlenka třeba nezakořenila do hlavy... Ne to nebyl ten důvod. Slíbil jsem Veru, že doma ještě s něčím pomůžu a už bylo po šestý.<br>
+
+### 7.12.
+
+Začínám pociťovat náznaky syndromu vyhoření. Někde hluboko v hlavě jsem to cítil už dýl, ale dospěl jsem k tomu, že je třeba to zapsat.<br>
+Ráno jsem vytíral a byl nešťastný z toho, že už asi po osmnácté jsem z mopu vyždímal tmavou vodu. A i když jsem dovytíral, nějak zvlášť jsem do práce nechvátal. Prostě se mi tam nechtělo. Taky se mi nechtělo posledního půl roku vstávat z postele. Paradoxně jsem Veru radil, ať si v práci nastaví mantinely, ale sám jsem jel za hranu.<br>
+Řekl jsem si, že zapsat to do deníku je první krok.<br>
 [>> Leden](2027_january.md)<br>
