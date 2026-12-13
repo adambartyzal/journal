@@ -9,7 +9,13 @@
 - [4.12. Topol zatím nejlepší](#412-topol-zatím-nejlepší)
 - [5.12. Film, ještě film a navrh hra](#512-film-ještě-film-a-navrh-hra)
 - [6.12. Windows je zlo](#612-windows-je-zlo)
-- [7.12.](#712)
+- [7.12. Prostě prima večer](#712-prostě-prima-večer)
+- [8.12.](#812)
+- [9.12.](#912)
+- [10.12. Dobrý/Špatný](#1012-dobrýšpatný)
+- [11.12.](#1112)
+- [12.12. Paralýza](#1212-paralýza)
+- [13.12. Proč věci nefungují?](#1312-proč-věci-nefungují)
 
 
 ### 1.12. Sisyfos a naslepo
@@ -90,12 +96,98 @@ Vyhrabat se z postele nám trvalo dost přes hodinu. Mě čekala cesta do Kolín
 K snídani vykouzlila ovesnou kaši s lesním ovocem. Moc dobrou. Veru je zázrak. Trolejbus mě svezl na Prosek, 195 do Libně a InterPanter do Kolína. InterPanter je lepší než Vysočina. Má internet, topí tak akorát a jede 160 km/h.<br>
 V Kolíne jsem dokonce chytil městskou. Pět minut teda stála na nádraží (asi čekala na tu Vysočinu) a pak se vydala zadem kolem nemocnice. Sněžilo. Bylo 5 pod nulou a Kolín vypadal vyzdobeně.<br>
 Máma koukala na nějaký Egyptský pseudo dokumenty. Uvařila kundálkovou polévku a ukázala mi nefunkční laptop. Skoro jsem ho rozchodil. Dostal jsem se do Windows ale pak ho nějaká aktualizace zase sestřelila. Napadlo mě, že jeho plotnový disk přes dd přenesu na můj starý SSD. Ale byl menší a úspěch kopie nebyl zaručen. A šachta ho kopírovala asi hodinu na můj disk a hodinu na SSD. A pak to selhalo. Velká škoda. Nakonec jsem laptop zabalil do batohu s tím, že jí doma nainstaluju Linux. Třeba Mint. Ten je pro BFU dobrej.<br>
-Máma mi nabalila dárky. Deku a nějaký ovoce. Oblékli jsme se a šli jsme na náměstí poslechnout si kapely. Nějakej cover band hrál hity Suchého a Šlitra. Lidí tam bylo požehnaně, ale ne odporně jako na Staromáku. Až jsem se za tu myšlenku styděl, ale přišlo mi, že to není zlý místo pro život.<br>
+Máma mi nabalila dárky. Deku a nějaký ovoce. Oblékli jsme se a šli jsme na náměstí poslechnout si kapely.<br>
+
+<a href="../images/2026_december/06_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/06_1.jpg"></a>
+
+Nějakej cover band hrál hity Suchého a Šlitra. Lidí tam bylo požehnaně, ale ne odporně jako na Staromáku. Až jsem se za tu myšlenku styděl, ale přišlo mi, že to není zlý místo pro život.<br>
+
+<a href="../images/2026_december/06_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/06_2.jpg"></a>
+
 Radši jsem vyrazil na vlak, aby se mi ta myšlenka třeba nezakořenila do hlavy... Ne to nebyl ten důvod. Slíbil jsem Veru, že doma ještě s něčím pomůžu a už bylo po šestý.<br>
 
-### 7.12.
+<a href="../images/2026_december/06_3.jpg" target="_blank"><img src="../images/thumbnails/2026_december/06_3.jpg"></a>
+
+
+### 7.12. Prostě prima večer
 
 Začínám pociťovat náznaky syndromu vyhoření. Někde hluboko v hlavě jsem to cítil už dýl, ale dospěl jsem k tomu, že je třeba to zapsat.<br>
 Ráno jsem vytíral a byl nešťastný z toho, že už asi po osmnácté jsem z mopu vyždímal tmavou vodu. A i když jsem dovytíral, nějak zvlášť jsem do práce nechvátal. Prostě se mi tam nechtělo. Taky se mi nechtělo posledního půl roku vstávat z postele. Paradoxně jsem Veru radil, ať si v práci nastaví mantinely, ale sám jsem jel za hranu.<br>
 Řekl jsem si, že zapsat to do deníku je první krok.<br>
+
+<a href="../images/2026_december/07_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/07_1.jpg"></a>
+
+
+<a href="../images/2026_december/07_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/07_2.jpg"></a>
+
+
+### 8.12.
+
+
+<a href="../images/2026_december/08_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/08_1.jpg"></a>
+
+
+### 9.12.
+
+
+<a href="../images/2026_december/09_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/09_1.jpg"></a>
+
+
+### 10.12. Dobrý/Špatný
+
+Co k snídani, když nemůžeš ohřívat věci mikrovlnkou? Topinky přeci. Tvrdý chleba bio a topinkovač nikdy nezklame.<br>
+Slídovou destičku z mikrovlnky jsem vzal s sebou do práce, do batohu nacpal, i mámy laptop včetně nabíječky a vyrazil na autobus. Jízda městskou se čtečkou elektronických knih je větší radost než jen s mobilem. Blížil jsem se konci knihy Spasitel.<br>
+V práci jsem připravil data na objednávku 1100 desek HLA a HLB, tak aby se Safiral mohl připravit na výrobu. <br>
+I když jsem s sebou měl čínu, vyrazil jsem z kluky do věže na smažené žampiony. Kromě Vláďi šel i Omar a Honzík. A ve čtyřech to už má smysl. <br>
+Během oběda nám napsal Romain. S Visou byl problém. Někde během cross testu se automatizovaný systém snažil HSlock restartovat, ale měli nastavené 3 vteřiny, což našemu zámku nestačí. A tak asi den robot máchal kartama nad čtečkou zbytečně. To bylo nemilé. Naštěstí neměl jen špatné správy. Mastercard prošel celý. Chtěl ode mě jen finální vyjádření, zda mají jejich report, posla do Mastercardu, či je třeba ještě ho nějak zrevidovat. Přišlo nám s Váďou, že je to v pohodě a dali jsme jim zelenou.<br>
+Z logů jsme toho ale moc nezjistili. Pravděpodobně na sériovce přestal fungovat jeden směr komunikace. Romain to restartoval a všichni jsme doufali, že tentokrát to projde.<br>
+Zabalil jsem mámy laptop, zapomněl na knížku a vyrazil na metro na Karlák. Byla už s Petrem v kostele a zabrala lavici, ve které bylo topení. To bylo praktický. Učinkující byli tři. Pěvkyně, akordeonista a recitátor. <br>
+
+<a href="../images/2026_december/10_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/10_1.jpg"></a>
+
+Nejvíc mě nadchnul ten akordeonista. Na harmoniku dokázal zahrát Vivaldiho zimu a to je věc napsaná pro smyčcový kvartet. I Varhany nahradil v českých i světových koledách. Bylo to fakt dobrý.<br>
+Mámu s Petrem jsem doprovodil na metro, spolu jsme dojeli na Florence a já pokračoval na Vysočanskou. Verunka doma byla zalezla v posteli. Prý jí byla v obýváku zima. A měla pravdu, bylo tam asi 18°C. Přenastavili jsme tak termostat. <br>
+
+### 11.12. 
+
+
+<a href="../images/2026_december/11_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/11_1.jpg"></a>
+
+
+<a href="../images/2026_december/11_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/11_2.jpg"></a>
+
+
+<a href="../images/2026_december/11_3.jpg" target="_blank"><img src="../images/thumbnails/2026_december/11_3.jpg"></a>
+
+
+### 12.12. Paralýza
+
+Měl jsem na víkend plán. Chtěl jsem v sobotu koupit širší překližku, dojet do práce a tam na ní vylejzrovat pokud možno už finální hry, který bych pak obrousil, nalakoval a dal kamarádům a známým. <br>
+Ale nevyšlo to. Z postele jsme se dostali někdy v jedenáct. Někdy v jednu jsme doobědvali. A já jsem moc nevěděl, co se sebou. Přišlo mi, že jsem nějakej neschopnej. Že všichni ostatní jsou schopnější než já a že čas utekl tak strašně rychle, že už bych toho v práci na laseru moc nezvládl.<br>
+Naštěstí Verunka byla fantastická. Uvařila a upekla dobroty a řekla, jdeme hrát KCDčko. Zítra je taky den.<br>
+A tak jsme řešili úkoly na svatbě v semíně a v realným světě neřešili vůbec nic. <br>
+
+<a href="../images/2026_december/12_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/12_1.jpg"></a>
+
+
+### 13.12. Proč věci nefungují? 
+
+Plán vstát brzy, rychle se nasnídat a začít pracovat na všem, co jsme odložili v předchozího dne, byl dobrý plán, ale jeho uskutečnění neprošlo stoprocentně. I tak jsme ale snídani měli za sebou v devět hodin. Někdy kolem desáté jsem dořešil nákup věcí na alze a před jedenáctou už jsem byl na cestě do Kobylis.<br>
+Proč Kobylis? Bauhaus měl totiž o 120 korun levnější překližku než OBI. A když chceš koupit překližky dvě, tak už se to vyplatí.<br>
+I tak to ale byla dlouhá cesta, během který se mi téměř vybil mobil. Což nechceš, když mobilem platíš, zařizuješ s ním věrnostní kartu a ještě ti slouží jako lítačka. Přepnul jsem ho tak na nějaký ultra úsporný režim a doufal, že mě nepotkají revizoři. <br>
+Bauhaus je lepší než oby. Překližky teda byly křivý jako prase. Ale zřejmě se prostě rovný sehnat nedají. Kupil jsem taky lak a lepidlo na dřevo. Nechal tam asi 15 set. Desky zabalil do papíru a vyrazil na cestu chumelenicí a deštěm.<br>
+
+<a href="../images/2026_december/13_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/13_1.jpg"></a>
+
+Tři tramvaje, čtyřicet minut a byl jsem v práci. A tam mě začínal chytat rapl. Napřed jsem objevil, že dlouhodobý test karty neprochází. Druhá věc, která mě intenzivně naštvala, byl počítač u laseru. Raz B-Berry se rozhodlo, že se prostě nezapne. Asi půl hodiny jsem to řešil a nakonec se rozhodl laserovat ze svýho laptopu. A co se té karty týče, zdá se, že 65536 transakcí je strop karty, po kterém se prostě zablokuje. <br>
+OK, zničil jsem testovací kartu. Co už, chybami se člověk učí.<br>
+A chyby, ty já umím. Desku jsem místo na čtyři části rozkrojil na tři. Ono totiž... dvanáct set, můžeš rozdělit na čtyřikrát tři, anebo třikrát čtyři. A to se jednoduše prohodí. Vlastně to ale bylo spíš ku prospěchu. Takhle jsem mohl připravit tři separátní hry. Akorát to prohnutí mě štvalo. Magnety se tam nevešly, přes 6 mm stejně neprocházely a když jsem chtěl použít těžkou desku, překážela laseru.<br>
+
+<a href="../images/2026_december/13_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/13_2.jpg"></a>
+
+Na jednu stranu mě štvala kolik času v tom topim a jak pomalu se posunu dopředu. Ale když jsem se z Lidlu se svačinou v bříšku vracel zpátky do práce, uvědomoval jsem si, že ten pocit, kdy vyrábíš něco, co nikdo jiný nevyrábí, za to stojí. <br>
+
+<a href="../images/2026_december/13_3.jpg" target="_blank"><img src="../images/thumbnails/2026_december/13_3.jpg"></a>
+
+Úplně jsem nepočítal s tím, že v práce budu do tři čtvrtě na deset, ale stalo se. I tak to nebyla poslední iterace. Průřezy nebyly dost hluboký a... no nelíbilo se mi to. Věděl jsem, že to dokážu líp.<br>
 [>> Leden](2027_january.md)<br>
