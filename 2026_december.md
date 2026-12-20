@@ -16,6 +16,13 @@
 - [11.12.](#1112)
 - [12.12. Paralýza](#1212-paralýza)
 - [13.12. Proč věci nefungují?](#1312-proč-věci-nefungují)
+- [14.12. Lepší/Horší](#1412-lepšíhorší)
+- [15.12. Kenneth vypráví o TQM](#1512-kenneth-vypráví-o-tqm)
+- [16.12. Trénink pokračuje](#1612-trénink-pokračuje)
+- [17.12. Poslední den tréninku](#1712-poslední-den-tréninku)
+- [18.12. Věčný trest](#1812-věčný-trest)
+- [19.12. Psi, kam se podíváš](#1912-psi-kam-se-podíváš)
+- [20.12.](#2012)
 
 
 ### 1.12. Sisyfos a naslepo
@@ -190,4 +197,84 @@ Na jednu stranu mě štvala kolik času v tom topim a jak pomalu se posunu dopř
 <a href="../images/2026_december/13_3.jpg" target="_blank"><img src="../images/thumbnails/2026_december/13_3.jpg"></a>
 
 Úplně jsem nepočítal s tím, že v práce budu do tři čtvrtě na deset, ale stalo se. I tak to nebyla poslední iterace. Průřezy nebyly dost hluboký a... no nelíbilo se mi to. Věděl jsem, že to dokážu líp.<br>
+
+### 14.12. Lepší/Horší
+
+Veru chvátala<br>
+polévka<br>
+španělština do uší<br>
+právník že platíme la rochelle<br>
+ivan infarkt<br>
+ve věži žemlovka<br>
+jlc pcb dřív než ninja odepsal<br>
+mouser<br>
+romain napsal že 99%<br>
+osazovat<br>
+asi v šest hotovo<br>
+
+<a href="../images/2026_december/14_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/14_1.jpg"></a>
+
+o tqm s gemini live<br>
+veru zapekla špagetovou dýni<br>
+dovolená?<br>
+aspoň koupit hamburk<br>
+najednou deset večer<br>
+
+### 15.12. Kenneth vypráví o TQM
+
+
+<a href="../images/2026_december/15_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/15_1.jpg"></a>
+
+
+<a href="../images/2026_december/15_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/15_2.jpg"></a>
+
+
+### 16.12. Trénink pokračuje
+
+
+### 17.12. Poslední den tréninku
+
+Těžko říct zda za to mohl hořčík večer, čtení až do 11, nebo prostě jen to, že už jsem měl toho školení plný zuby, ráno jsem cítil extrémní únavu. Věru připravila čočku a k čočce fazolky. Bylo to trochu absurdní kombo. A já vlastně neměl moc hlad. Hlad mají lidi, kteří mají energii. Ale něco jsem do sebe nacpal. Pustil jsem si tajný desk koncert a cpal do pusy jednu lžíci čočky za druhou.<br>
+Rád bych napsal že vím co jsem dělal v trolejbuse autobuse, ale prostě jsem asi jen tupě si do mobilu, protože večer jsem neměl žádnou vzpomínku na to že bych četl, nebo něco vymýšlel. Ale vlastně ne odpovídal jsem panu Ambrožovi. CBN tester je zlobil.<br>
+Do práce jsem došel jen chvilku předtím, než Kenneth začal povídat. A pak povídal a povídal a povídal. Přede mnou se DJ rýpal ve switchi a za mnou Ivan řešil jak hoří baterie v nabíjecím boxu a snažil se vy fabulovat, co se vlastně ve Francii mohlo stát. Říkal jsem mu, že je to zbytečný. Že on to platit nebude, že je to mezi pojišťovnami. Ale sedělo mu to v hlavě, a když ti něco sedí v hlavě, musíš to dořešit.<br>
+Vypisovat do deníku, o čem Kenneth mluvil, nemá smysl. Nebyl jsem z toho v depresi jako ten první den, jen toho bylo fakt hodně. Bylo toho třeba připravit fakt hodně.<br>
+Naštěstí přepis whisperem fungoval dobře.<br>
+Po práci jsem šel laserovat další desku. Nějak to nefungovalo dobře. Možná ze jsem zašpinil čočku. Stejná síla a rychlost jako u první šestky druhou neprořízla. Lakování nepřinášelo kýžený výsledek. Lepení stálo za prd. Videa o uměle inteligenci na YouTube vem mě vzbuzovala další depresi. AI krade z činností radost.<br>
+A co já vlastně dělal abych měl radost?<br>
+Přestal jsem jezdit na kole, přestal jsem plavat,  neběhal jsem, badminton jsem nehrál ani nepamatuju. A to metro šlo do hajzlu.<br>
+Knížky. Dámský gambit mě bavil dost. <br>
+
+### 18.12. Věčný trest
+
+
+<a href="../images/2026_december/18_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/18_1.jpg"></a>
+
+
+<p><video loop autoplay muted style="width:100%;max-width:800px"><source src="../images/2026_december/18_1.mp4" type="video/mp4"></video></p>
+
+koukat na scrubs<br>
+
+<a href="../images/2026_december/18_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/18_2.jpg"></a>
+
+
+### 19.12. Psi, kam se podíváš
+
+
+<a href="../images/2026_december/19_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/19_1.jpg"></a>
+
+k martě<br>
+jirka musel vyrazit<br>
+dort pro psy<br>
+boršč pro lidi<br>
+a ještě další dobroty<br>
+
+### 20.12. 
+
+Dvě skleničky vína mi rozbily spánek? Možná bych měl pít víc, abych měl alespoň nějakej baseline. I když, to asi není nejlepší metoda.<br>
+Z TODO listu toho od předchozího dne moc neubylo. Například třeba vyřešit místo na svatbu. Bylo třeba to dořešit a Veru zavolala pánovi z Radostína.<br>
+Do baumaxu pro hmoždinky do sádroše.<br>
+Pověsil jsem Veru peg board. <br>
+Probudil jsem se a hodinky ukazovali za 20 minut 5. Venku byla tma. Taková, že jsem si nebyl jistý, jestli je to pět odpoledne, nebo pět v noci. Nejkratší den v roce měl být až v pondělí, ale jen o pár vteřin.<br>
+Němel jsem pocit, že by mi zlatý kuličky vitamínu D přinášely stejnou radost jako skutečný sluníčko. Vlastně jsem mi přišlo, že jsou docela k hovnu. Ale možná, že bez nich by to bylo úplně na smyčku. <br>
+Ponořil jsem se do knížky a došlo mi, jak moc mi Kindle chyběl. A Kobo Clara byla lepší než můj starý Paperwhite 3. <br>
 [>> Leden](2027_january.md)<br>
