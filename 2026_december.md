@@ -23,6 +23,12 @@
 - [18.12. Věčný trest](#1812-věčný-trest)
 - [19.12. Psi, kam se podíváš](#1912-psi-kam-se-podíváš)
 - [20.12.](#2012)
+- [21.12.](#2112)
+- [22.12.](#2212)
+- [23.12. Gravírování v pressu](#2312-gravírování-v-pressu)
+- [24.12. Na pohodu vánoce](#2412-na-pohodu-vánoce)
+- [25.12. Necítím problém](#2512-necítím-problém)
+- [26.12.](#2612)
 
 
 ### 1.12. Sisyfos a naslepo
@@ -267,6 +273,16 @@ jirka musel vyrazit<br>
 dort pro psy<br>
 boršč pro lidi<br>
 a ještě další dobroty<br>
+hra Lili <br>
+konzole<br>
+jak vymyslet cokoliv<br>
+s Vildou o hezkém za dobu co jsme se neviděli<br>
+Veru sociálně vyřízená<br>
+na vlak a metrem dom<br>
+veselou hudbu do sluchátek<br>
+
+<a href="../images/2026_december/19_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/19_2.jpg"></a>
+
 
 ### 20.12. 
 
@@ -276,5 +292,136 @@ Do baumaxu pro hmoždinky do sádroše.<br>
 Pověsil jsem Veru peg board. <br>
 Probudil jsem se a hodinky ukazovali za 20 minut 5. Venku byla tma. Taková, že jsem si nebyl jistý, jestli je to pět odpoledne, nebo pět v noci. Nejkratší den v roce měl být až v pondělí, ale jen o pár vteřin.<br>
 Němel jsem pocit, že by mi zlatý kuličky vitamínu D přinášely stejnou radost jako skutečný sluníčko. Vlastně jsem mi přišlo, že jsou docela k hovnu. Ale možná, že bez nich by to bylo úplně na smyčku. <br>
-Ponořil jsem se do knížky a došlo mi, jak moc mi Kindle chyběl. A Kobo Clara byla lepší než můj starý Paperwhite 3. <br>
+Ponořil jsem se do knížky a došlo mi, jak moc mi Kindle chyběl. A Kobo Clara byla lepší než můj starý Paperwhite 3.<br>
+
+<a href="../images/2026_december/20_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/20_1.jpg"></a>
+
+
+<a href="../images/2026_december/20_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/20_2.jpg"></a>
+
+
+### 21.12.
+
+Vláďovo metro<br>
+udělal návod<br>
+a strávil na tom celej víkend<br>
+ivan měl mít volno ale přišel<br>
+Přemýšleli jsme o odtahu a když jsme šli na oběd, on už tam byl<br>
+na metro<br>
+Veru v karlíně<br>
+narazil do skla<br>
+na Lužiny do nejvyššího patra<br>
+mega cute byteček<br>
+niněra<br>
+svařák a polévka<br>
+milej večer<br>
+cestou zpátky jsem koukal na trhy a finance<br>
+nějak jsem si odžízl coinbase wallet, byly tam 2 tisíce USDT. Bylo by naprd o to přijít, ale ne katastrofální. Nakonec jsem našel zálohu na iCloudu.<br>
+
+<a href="../images/2026_december/21_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/21_1.jpg"></a>
+
+
+<a href="../images/2026_december/21_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/21_2.jpg"></a>
+
+
+<a href="../images/2026_december/21_3.jpg" target="_blank"><img src="../images/thumbnails/2026_december/21_3.jpg"></a>
+
+
+<a href="../images/2026_december/21_4.jpg" target="_blank"><img src="../images/thumbnails/2026_december/21_4.jpg"></a>
+
+
+### 22.12.
+
+Verunka je bordelář.<br>
+Asi se snaží nebýt, ale uvnitř je. Ráno jsem uklízel až do devíti a stejně bylo třeba udělat generálku. Termín který Veru používala, ale nikdy jsem ji neviděl ji udělat <br>
+S OBI jsem skončil. <br>
+Zastavil jsem se tam na cestě do práce prověrky a možná pro brusku ale všechno bylo hrozně drahý. Každý produkt na který jsem se podíval na Alze stál skoro polovinu. Navíc nefungovala aplikace, takže nesmí použít kupóny a paní na pokladně mi naúčtovala o 19 Kč víc než říkala cedulka.<br>
+Bylo to naposledy co jsem do toho krámu vlezl<br>
+drknul jsem si do gravírování<br>
+snaha to srovnat<br>
+skoro dobrý<br>
+ale horní hrany byly malý<br>
+
+<a href="../images/2026_december/22_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/22_1.jpg"></a>
+
+
+<a href="../images/2026_december/22_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/22_2.jpg"></a>
+
+
+### 23.12. Gravírování v pressu
+
+Veru nemusela vstávat brzy a tak jsem i já ráno nechvátal. Většina lidí v práci už měla volno a já jsem se rozhodl srovnat napracované přesčasy a víc laserovat než vyvíjet. Laserování mě čekala fůra. A hlavně broušení. Každá dlaždice, každej blbej vláček a figurka. Napřed obrousit saze od řezu, pak očištění vzduchem a pak broušení povrchů. A lakování.<br>
+Na lakování metra pro Veselé jsem se nakonec vykvákl. Lak rozpíjel texty a bez něj byla kresba kontrastnější. Akorát to míň vydrží.<br>
+V práci byli DJ, Ríša, Petr. Ríšovi jsem pomáhal s autem. Nějak moc věřil AI, ale ta mu s výměnou žárovek moc nepomáhala. Přitom stačilo použít selský rozum. DJ dělal něco ve vývoji a Petr jezdil pucmašinou. Vzal jsem nějakou malinu, nainstaloval na ní Raspbian Lite, SSHčkem na něj nahrál server a službu na Sisyfose a pustil stroj makat. Venku na chvíli vyšlo slunko a tak jsem šel zavolat ženě a pít čaj před halu. Měl jsem pro jednou radost z počasí.<br>
+
+<a href="../images/2026_december/23_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/23_1.jpg"></a>
+
+Chtěl jsem mít hotovo ve 3, ale nakonec jsem vyrážel ve 4. Těch dílků bylo fakt moc.<br>
+
+<a href="../images/2026_december/23_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/23_2.jpg"></a>
+
+Sisyfos za tu dobu udělal 2500 cyklů. A Veru upekla pizzu. Do autobusu mi posílala fotky, asi abych si víc uvědomil, že jsem ten den jedl jen misku čočky.<br>
+Času nebylo nazbyt. Nestihl jsem se oholit, sbalil jsem se jen v rychlíku a Verunku jsem popoháněl, protože kdybychom nestihli 136ku, museli bychom jet vlakem o dvě hodiny později. Dobíhal jsem tak autobus s lednicí, která měla asi milión kilo a když jsem pak zahlídl náš autobus a stihl do něj naskočit, měl jsem pocit lepší než z nějaký medaile. A taky mě píchalo na plicích jako bych zrovna doběhl maraton. Bylo třeba zlepšit si kondici.<br>
+Na nádru Veru koupila křížovky, do Kolína nás odvezl InterPanter a do Ratboře Regionova. Verunka z vlaku k Evě vlastně ještě nešla, ale trefit na Školní ulici nebyl problém.<br>
+přes ves<br>
+nechali spát nahoře<br>
+robin a stiga<br>
+do <br>
+
+<a href="../images/2026_december/23_3.jpg" target="_blank"><img src="../images/thumbnails/2026_december/23_3.jpg"></a>
+
+
+<a href="../images/2026_december/23_4.jpg" target="_blank"><img src="../images/thumbnails/2026_december/23_4.jpg"></a>
+
+
+### 24.12. Na pohodu vánoce
+
+Pospávali jsme až do devíti. Veru se nahoře spalo dobře. Prý tam bylo tepleji. Spíš tam bylo vlhčeji. Ale jo, i mě záda bolela míň.<br>
+Přemýšlel jsem čím to je. Na kole jsem neseděl ani nepamatuju. Kolo šlo škrtnout. Židle v práci? Možná. Postel doma.. dost možná. Protahování hamstringů a hipflexorů pomáhalo. Dal jsem tomu chvíli.<br>
+Všichni Veselí už byli vzhůru, když jsme se přidali ke snídani. Vánočka se petrovi povedla. Sice se rozplácla, ale byla krásně nadýchaná. Petr po jídle vyrazil autem do OBI pořídit pátou židli, protože na takové davy nebyl dům připravený. Chvilku po tom co odjel mi zavolal táta. Asi úplně nečekal, že budeme u Evy, ale postupně si popovídal se mnou, v Verunkou, s Robinem i Evou.<br>
+S Robinem si prý volal poprvé. A taková malá jiskra Evy vztah k němu moc nepookřála. Asi oprávněně.<br>
+Když pršelo, zkoušeli jsme rozchodit nějakou hru na Playstation, ke které se mělo dát připojit pomocí mobilů. Naklápěním, se měly dát ovládat různé minihry, ale na iOS i Android vývojáři aplikace přestali podporovat a tak jsme přešli do offlajnu a rozestavěli monopoly. Hrál jsem je asi poprvé v životě a zajímala mě pravidla. Veru s Robinem mi jich moc neřekli a musel jsem je studovat z přiložené brožury.<br>
+Moc jasné instrukce to nebyly. Ne že bych prohrál kvůli tomu. Verunce hry jdou. Kdyby byla takový podnikavec i ve skutečnosti, vlastnili bychom půl Prahy a možná i Republiky.<br>
+Petr uvařil čočku. S klobásou pro masožravce a vajíčkem pro zbytek. Byla moc dobrá. Nacpal jsem se k prasknutí. Až se mi při procházce k rybníkům po odchodu deštiva chodilo těžko.<br>
+Šli jsme totiž protáhnout nohy a nakrmit kachny. Ty se ale rozhodli, že naše vločky nechtějí. Ani na rybníku za vsí, ani v tom pod školou. Jejich problém. Vločky taky šly do krmítka ptákům.<br>
+
+<a href="../images/2026_december/24_1.jpg" target="_blank"><img src="../images/thumbnails/2026_december/24_1.jpg"></a>
+
+Slunko zapadlo, já uvařil a naporcoval celer, Petr lososa a kuře a ještě udělal salát. Společnými silami jsme řízky obalili. Veru dostala klepec ve stize, stejně jako já předchozího večera a když přišel čas aby ježíšek přinesl dárky pod strom, vyrazili jsme s prskavkami k vánočnímu stromu na náves.<br>
+
+<p><video loop autoplay muted style="width:100%;max-width:800px"><source src="../images/2026_december/24_1.mp4" type="video/mp4"></video></p>
+
+A když jsme se vrátili, ježšek nezklamal a dárky přinesl. Spoustu oblečení s Kozlem pro Robina, Žofku, terénní auto na dálkové ovládáni, Aktivity, čaje a sůl do koupele pro mě a Verunku a Metro pro Veselé.<br>
+Do Metra jsme se pustili hned po vyzkoušení autíčka. Mělo úspěch i přes všechny jeho vady. Ale Petr měl pravdu, mělo být větší. Udělám ho větší.<br>
+
+<a href="../images/2026_december/24_2.jpg" target="_blank"><img src="../images/thumbnails/2026_december/24_2.jpg"></a>
+
+Dál jsme pokračovali v Aktivitách. Napřed v týmech a potom nám Robin předváděl, popisoval a kreslil na střídačku. Skoro.. ho to unavilo. A hodně ho to bavilo.<br>
+Byl to fajn štědrej den.<br>
+
+### 25.12. Necítím problém
+
+dojedli jsm vánočku<br>
+kozí příběh fakt špatná pohádka<br>
+Veru se zlepšila ve stize<br>
+Eva nás nakonec hodila do Kolína na vlak. Všechny. Veselí jeli za tchýní a my na vlak do Ostravy. Jeli jsme docela pomalu, což bylo ok, Eva jezdit začínala. Petr jí radil, ale oba jsme se s Verunkou shodli v tom, že byl až moc ostrej.<br>
+Stihli jsme to tak akorát, rozloučili jsme se na K+R a vlak už na nás čekal. V našem kupé byl nějaký pár asi Ukrajinců. Moc toho nenapovádali. Po chvíli se zvedli a odešli. Veru v humoru řekla, že asi smrdíme. Opak byl ale pravdou. Ta holčina si určitě nečistila zuby už notně dlouho. Zní to divně, že tomu věnuju tolik textu, ale ten odér byl fakt zlej.<br>
+Po nich k nám v Pardubicích přistoupila paní se třemi dětmi. Kluk koukal na šachové partie, holka v rebelijní fázi s metalovou mikinou a kouskama kovů v obličeji četla knihy a povídala o tom, že u písemky toho zapsala tolik, že se jí to nevešlo na dvojnásobný množství papírů. Veru nabídla cukroví a trochu jsme si povídali. Byli moc milí, jeli do Beskyd na rodinný sraz.<br>
+Já četl Dámský gambit a pak trochu psal. Deník zas nabral skluz. Než jsem se ale nadál, byli jsme na Svinově.<br>
+Ondráčkovic nás vyzvedli Rapidem a společně jsme jeli k Babičce.<br>
+jídlo<br>
+dárky<br>
+cukroví<br>
+pak k borkům<br>
+terka i anet<br>
+dixit a česko<br>
+jednohubky a chlebíčky<br>
+Povídání a únava<br>
+absudní situace s autem<br>
+gauč a horko<br>
+
+### 26.12.
+
+V noci mi bylo horko. Otáčel jsem se jak ražniči a až pořádné vyvětrání mi pomohlo usnout. Ale víno mi se spánkem nepomáhalo, to byla tutovka. Ráno jsme tradičně snídali zapečené toasty se sýrem a kečupem. Babička mi dala vyluštit sudoku z Překvapení, se kterým bojovala. Nebylo vůbec jednoduchý. Naštěstí si ale Babča šla dáchnout a dala mi tak čas luštění. Nakonec jsem to dal do kupy.<br>
+Venku bylo pěkně. Oblékli jsme se a vyrazili jsme ven na procházku. Dole jsme vytáhli vozík a kolem Vodního světa jsme došli do  Bělského lesa. Tlačil jsem vozík a aspoň trochu se po pár dnech hýbal.<br>
 [>> Leden](2027_january.md)<br>
